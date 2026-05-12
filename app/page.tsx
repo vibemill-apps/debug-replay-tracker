@@ -24,7 +24,7 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen bg-white">
-      <article className="max-w-[700px] mx-auto px-4 py-12 md:py-16">
+      <article className="max-w-[700px] mx-auto px-5 py-12 md:py-16">
         {/* Header */}
         <header className="mb-10">
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-tight tracking-tight">
